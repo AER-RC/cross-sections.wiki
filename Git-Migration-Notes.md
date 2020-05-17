@@ -79,4 +79,7 @@ rpernak = rpernak <rpernak>
 vpayne = vpayne <vpayne>
 (no author) = no_author <no_author@no_author>
 % svn2git https://svn.aer.com/svn/aer/project/RD/XS_FILES --authors authors-xs.txt --no-minimize-url
+% git remote add origin git@github.com:AER-RC/cross-sections.git
+% git push -u origin master
+% git push --tags origin
 ```
