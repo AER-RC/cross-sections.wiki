@@ -25,7 +25,7 @@ git push origin master
 
 2. Draft a [new release](https://github.com/AER-RC/cross-sections/releases). Tag and Release Title should be `v3.8`, and Target should be `master`. What's New bullets should be added in description.
 
-3. Update Wiki pages (certainly [What's New](https://github.com/AER-RC/cross-sections/wiki/What's-New), possibly others.
+3. Update Wiki pages (certainly [What's New](https://github.com/AER-RC/cross-sections/wiki/What's-New)), possibly others.
 
 4. In repositories that are dependent on `cross-sections` (right now, only [LBLRTM](https://github.com/AER-RC/LBLRTM)), point the `cross-sections` submodule `HEAD` to the newest release:
 
